@@ -47,7 +47,6 @@ Piano • Classic literature (Tolstoy & Twain) • Late-night philosophy chats �
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINK_HERE)
 [![SoundCloud](https://img.shields.io/badge/-SoundCloud-FF5500?style=flat&logo=soundcloud&logoColor=white)](https://soundcloud.com/capybara-watanabe)
 [![Website](https://img.shields.io/badge/-Portfolio-000?style=flat&logo=windows-terminal&logoColor=white)](https://zachbohl.com)
-![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/Elroy_Muscato)
 
 ---
 
