@@ -1,63 +1,168 @@
-<!-- Greeting -->
-<h2 align="center">Hey there, I'm Zach 👋</h2>
+<!-- ======================= -->
+<!-- 🔥 HEADER -->
+<!-- ======================= -->
+
+<h1 align="center">Zach Bohl</h1>
 
 <p align="center">
-  🧑‍💻 CS M.S. &nbsp;•&nbsp; 🧠 Quantum-curious &nbsp;•&nbsp; 🎧 a.k.a. <a href="https://soundcloud.com/capybara-watanabe">Capybara Watanabe</a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&color=00F5D4&center=true&vCenter=true&width=700&lines=Systems+Programmer;Rust+Engineer;Compiler+Builder;Low-Level+Enthusiast;AI+Systems" />
+</p>
+
+<p align="center">
+  Systems-focused engineer building compilers, low-level tools, and AI-backed systems.
 </p>
 
 ---
 
-### 🗒️ Mission
-I’m a recent Master of Science grad now coding for good at a nonprofit. My goal?  
-**Use software & science to make the world a better, cooler place—and drop sick beats while I’m at it.**
+<!-- ======================= -->
+<!-- ⚡ QUICK SIGNAL -->
+<!-- ======================= -->
+
+```bash
+> focus
+- Systems programming (Rust, C/C++)
+- Compilers & static analysis
+- AI systems with real-world constraints
+
+> currently
+- Building qasm-rs (OpenQASM 3 compiler in Rust)
+- Exploring type systems for correctness guarantees
+- Deepening OS + memory management knowledge
+
+> seeking
+- Systems / infrastructure roles
+- Backend or platform engineering
+- AI systems with technical depth
+```
 
 ---
 
-### 🛠 Tech Stack
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+<!-- ======================= -->
+<!-- 📊 STATS -->
+<!-- ======================= -->
 
-**Areas I’m obsessed with:** Quantum Computing • Generative AI • Operating Systems • App Dev • UX Design
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zach1020&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zach1020&theme=tokyonight&hide_border=true" height="150"/>
+</p>
 
----
-
-### 🚀 Featured Projects
-| Project | One-Liner | Tech |
-|---------|-----------|------|
-| **🌀 Quantum Bloch** | Jupyter notebook exploring orthogonal and non-orthogonal qubits in the Bloch Sphere | Python · Jupyter Notebook|
-| **🔎 RustDevFindJob** | Web app matching Rust devs with employers | SQLx · Next.js |
-| **🦦 RustybaraOS** | Hobby UNIX-like OS kernel written from scratch in Rust (because why not?) | Rust · x86 ASM |
-
-*(More projects on the way—stay tuned!)*
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zach1020&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
+</p>
 
 ---
 
-### 🎹 When I’m not coding…
-Piano • Classic literature (Tolstoy & Twain) • Late-night philosophy chats • DJing/Producing lo-fi hip-hop as **Capybara Watanabe** 🎛️
+<!-- ======================= -->
+<!-- 🧪 PROJECTS -->
+<!-- ======================= -->
+
+## 🧪 Selected Work
+
+### 🧠 qasm-rs — OpenQASM 3 Compiler (Rust)
+- Building a compiler for quantum programs with **static correctness guarantees**
+- Implementing a **linearity analysis pass** to prevent use-after-measure errors
+- Focus on **type systems, IR design, and compile-time safety**
 
 ---
 
-### 🌐 Find Me Around
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINK_HERE)
-[![SoundCloud](https://img.shields.io/badge/-SoundCloud-FF5500?style=flat&logo=soundcloud&logoColor=white)](https://soundcloud.com/capybara-watanabe)
-[![Website](https://img.shields.io/badge/-Portfolio-000?style=flat&logo=windows-terminal&logoColor=white)](https://zachbohl.com)
+### 🎧 PodSkip — Audio ML System
+- Detects and skips ads in podcast streams
+- Combines **signal processing + ML classification**
+- Built as an end-to-end system (data → model → inference)
 
 ---
 
-<details>
-<summary>📈 GitHub Stats</summary>
+### 🌊 CapyStream — Streaming Backend (Experimental)
+- Real-time media handling system
+- Exploring **throughput, latency, and stream processing design**
 
-![Zach's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zach1020&show_icons=true&theme=tokyonight&hide=stars)
+---
 
-</details>
+### 🧱 Systems Experiments
+- Memory allocators in Rust
+- OS-level concepts (processes, memory, scheduling)
+- Low-level debugging and performance work
 
-<div align="center">
-  <sub>Built with ❤️, ☕, and way too many open browser tabs.</sub><br/>
-  <sup>Last updated: July 2025</sup>
-</div>
+---
+
+<!-- ======================= -->
+<!-- 🧰 STACK -->
+<!-- ======================= -->
+
+## 🧰 Technical Stack
+
+**Systems**
+```
+Rust • C • C++ • Memory Management • OS Concepts • Compilers
+```
+
+**Backend / Infra**
+```
+Distributed Systems (learning) • APIs • Real-time systems • Streaming
+```
+
+**AI / ML**
+```
+Python • PyTorch • Qiskit • Applied ML systems
+```
+
+**Web (supporting role)**
+```
+TypeScript • React • Next.js • Prisma • Stripe
+```
+
+---
+
+<!-- ======================= -->
+<!-- 🚧 CURRENT STATUS -->
+<!-- ======================= -->
+
+## 🚧 Current Work
+
+```diff
++ Developing compiler passes in qasm-rs
++ Studying quantum computing + program analysis
++ Applying for systems / infrastructure roles
+! Always building and iterating
+```
+
+---
+
+<!-- ======================= -->
+<!-- ⚡ PHILOSOPHY -->
+<!-- ======================= -->
+
+## ⚡ Engineering Approach
+
+- Prefer **correctness over cleverness**
+- Use **type systems and static analysis** to eliminate classes of bugs
+- Build systems that are **observable, debuggable, and predictable**
+- Interested in problems where **performance and correctness both matter**
+
+---
+
+<!-- ======================= -->
+<!-- 🎧 PERSONAL NOTE -->
+<!-- ======================= -->
+
+## 🎧 Outside of Code
+
+I produce and DJ electronic music as *Capybara Watanabe*  
+(creative coding and systems thinking overlap more than you'd expect)
+
+---
+
+<!-- ======================= -->
+<!-- 📫 CONTACT -->
+<!-- ======================= -->
+
+## 📫 Contact
+
+- 🌐 https://zachbohl.com
+- 💻 https://github.com/zach1020
+
+---
+
+<p align="center">
+  <i>If you're working on difficult, high-performance systems or interesting infrastructure problems — I want in.</i>
+</p>
