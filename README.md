@@ -1,168 +1,137 @@
-<!-- ======================= -->
-<!-- 🔥 HEADER -->
-<!-- ======================= -->
+<!--
+  Zach Bohl — GitHub Profile README
+  Optimized for systems / infrastructure recruiters.
+-->
 
 <h1 align="center">Zach Bohl</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&color=00F5D4&center=true&vCenter=true&width=700&lines=Systems+Programmer;Rust+Engineer;Compiler+Builder;Low-Level+Enthusiast;AI+Systems" />
+  <b>Systems-focused engineer building compilers, low-level tools, and AI-backed systems.</b>
 </p>
 
 <p align="center">
-  Systems-focused engineer building compilers, low-level tools, and AI-backed systems.
+  <a href="https://zachbohl.com">Portfolio</a> ·
+  <a href="https://github.com/zach1020">GitHub</a>
 </p>
 
 ---
 
-<!-- ======================= -->
-<!-- ⚡ QUICK SIGNAL -->
-<!-- ======================= -->
+## Quick Signal
 
-```bash
-> focus
-- Systems programming (Rust, C/C++)
-- Compilers & static analysis
-- AI systems with real-world constraints
+```text
+focus:
+  - Systems programming in Rust, C, and C++
+  - Compilers, static analysis, and program correctness
+  - Backend / infrastructure systems with real-world constraints
 
-> currently
-- Building qasm-rs (OpenQASM 3 compiler in Rust)
-- Exploring type systems for correctness guarantees
-- Deepening OS + memory management knowledge
+currently:
+  - Building qasm-rs, an OpenQASM 3 compiler in Rust
+  - Exploring type systems for correctness guarantees
+  - Deepening OS, memory management, and infrastructure knowledge
 
-> seeking
-- Systems / infrastructure roles
-- Backend or platform engineering
-- AI systems with technical depth
+seeking:
+  - Systems engineering
+  - Infrastructure / platform engineering
+  - Backend engineering with technical depth
+  - AI systems roles where correctness and performance matter
 ```
 
 ---
 
-<!-- ======================= -->
-<!-- 📊 STATS -->
-<!-- ======================= -->
+## Selected Work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zach1020&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zach1020&theme=tokyonight&hide_border=true" height="150"/>
-</p>
+### qasm-rs — OpenQASM 3 Compiler in Rust
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zach1020&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</p>
+Building a compiler for quantum programs with static correctness guarantees.
 
----
+- Implementing a linearity analysis pass to prevent use-after-measure errors
+- Exploring Rust-inspired ownership ideas for quantum program safety
+- Focus areas: parsing, IR design, static analysis, type systems, and compile-time guarantees
 
-<!-- ======================= -->
-<!-- 🧪 PROJECTS -->
-<!-- ======================= -->
+### PodSkip — Audio ML System
 
-## 🧪 Selected Work
+AI-powered podcast ad detection and skipping.
 
-### 🧠 qasm-rs — OpenQASM 3 Compiler (Rust)
-- Building a compiler for quantum programs with **static correctness guarantees**
-- Implementing a **linearity analysis pass** to prevent use-after-measure errors
-- Focus on **type systems, IR design, and compile-time safety**
+- Combines signal processing and ML classification
+- Built as an end-to-end system from data to inference
+- Focus areas: audio processing, model evaluation, and practical ML deployment constraints
 
----
+### CapyStream — Streaming Backend
 
-### 🎧 PodSkip — Audio ML System
-- Detects and skips ads in podcast streams
-- Combines **signal processing + ML classification**
-- Built as an end-to-end system (data → model → inference)
+Experimental real-time media / streaming backend.
 
----
+- Explores stream processing, latency, throughput, and backend reliability
+- Focus areas: media systems, API design, and real-time infrastructure
 
-### 🌊 CapyStream — Streaming Backend (Experimental)
-- Real-time media handling system
-- Exploring **throughput, latency, and stream processing design**
+### Systems Experiments
+
+A growing set of low-level projects and experiments.
+
+- Rust memory allocators
+- OS-level concepts: processes, memory, scheduling, and filesystems
+- Emulator / VM experiments
+- Performance debugging and low-level tooling
 
 ---
 
-### 🧱 Systems Experiments
-- Memory allocators in Rust
-- OS-level concepts (processes, memory, scheduling)
-- Low-level debugging and performance work
+## Technical Stack
 
----
+### Systems
 
-<!-- ======================= -->
-<!-- 🧰 STACK -->
-<!-- ======================= -->
-
-## 🧰 Technical Stack
-
-**Systems**
-```
-Rust • C • C++ • Memory Management • OS Concepts • Compilers
+```text
+Rust · C · C++ · Linux · Memory Management · OS Concepts · Compilers
 ```
 
-**Backend / Infra**
-```
-Distributed Systems (learning) • APIs • Real-time systems • Streaming
+### Backend / Infrastructure
+
+```text
+APIs · Streaming Systems · Real-Time Systems · Platform Engineering · Observability
 ```
 
-**AI / ML**
-```
-Python • PyTorch • Qiskit • Applied ML systems
+### AI / ML
+
+```text
+Python · PyTorch · Qiskit · Applied ML · AI-backed developer tools
 ```
 
-**Web (supporting role)**
-```
-TypeScript • React • Next.js • Prisma • Stripe
+### Web
+
+```text
+TypeScript · React · Next.js · Node.js · Prisma · Stripe · Vercel
 ```
 
 ---
 
-<!-- ======================= -->
-<!-- 🚧 CURRENT STATUS -->
-<!-- ======================= -->
-
-## 🚧 Current Work
+## Current Work
 
 ```diff
 + Developing compiler passes in qasm-rs
-+ Studying quantum computing + program analysis
++ Studying quantum computing and program analysis
++ Building deeper Rust systems programming fluency
 + Applying for systems / infrastructure roles
 ! Always building and iterating
 ```
 
 ---
 
-<!-- ======================= -->
-<!-- ⚡ PHILOSOPHY -->
-<!-- ======================= -->
+## Engineering Approach
 
-## ⚡ Engineering Approach
-
-- Prefer **correctness over cleverness**
-- Use **type systems and static analysis** to eliminate classes of bugs
-- Build systems that are **observable, debuggable, and predictable**
-- Interested in problems where **performance and correctness both matter**
+- Prefer correctness over cleverness
+- Use type systems and static analysis to eliminate entire classes of bugs
+- Build systems that are observable, debuggable, and predictable
+- Care about performance, reliability, and clean abstractions
+- Interested in infrastructure where correctness and speed both matter
 
 ---
 
-<!-- ======================= -->
-<!-- 🎧 PERSONAL NOTE -->
-<!-- ======================= -->
+## Outside of Code
 
-## 🎧 Outside of Code
+I produce and DJ electronic music as **Capybara Watanabe**.
 
-I produce and DJ electronic music as *Capybara Watanabe*  
-(creative coding and systems thinking overlap more than you'd expect)
-
----
-
-<!-- ======================= -->
-<!-- 📫 CONTACT -->
-<!-- ======================= -->
-
-## 📫 Contact
-
-- 🌐 https://zachbohl.com
-- 💻 https://github.com/zach1020
+Creative coding, audio systems, and low-level engineering overlap more than you might think.
 
 ---
 
 <p align="center">
-  <i>If you're working on difficult, high-performance systems or interesting infrastructure problems — I want in.</i>
+  <i>If you're working on difficult systems, infrastructure, compilers, or AI engineering problems — I want in.</i>
 </p>
