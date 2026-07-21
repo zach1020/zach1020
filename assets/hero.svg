@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Zach Bohl — systems, quantum, AI</title>
+  <desc id="desc">A dark cyan and violet technical instrument-panel header.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10131c"/>
+      <stop offset=".52" stop-color="#08090d"/>
+      <stop offset="1" stop-color="#0c0e14"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f0f3fa"/>
+      <stop offset="1" stop-color="#8a8f9c"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow">
+      <stop stop-color="#00e5ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow">
+      <stop stop-color="#7c5cff" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#c9ccd6" stroke-opacity=".055"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#panel)" stroke="#c9ccd6" stroke-opacity=".18"/>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#grid)"/>
+  <ellipse cx="740" cy="80" rx="420" ry="260" fill="url(#cyanGlow)"/>
+  <ellipse cx="1120" cy="285" rx="360" ry="220" fill="url(#violetGlow)"/>
+
+  <g fill="none" stroke="#00e5ff" stroke-opacity=".72">
+    <path d="M760 94H1138" stroke-width="1"/>
+    <path d="M760 160H1138" stroke-width="1"/>
+    <path d="M760 226H1138" stroke-width="1"/>
+    <circle cx="820" cy="94" r="10"/>
+    <path d="M810 94h20M820 84v20"/>
+    <circle cx="922" cy="160" r="10"/>
+    <path d="M912 160h20M922 150v20"/>
+    <circle cx="1060" cy="226" r="10"/>
+    <path d="M1050 226h20M1060 216v20"/>
+    <path d="M820 104v46M922 170v46" stroke-dasharray="3 5" stroke-opacity=".4"/>
+  </g>
+  <g fill="#7c5cff" filter="url(#glow)">
+    <circle cx="820" cy="94" r="3"/>
+    <circle cx="922" cy="160" r="3"/>
+    <circle cx="1060" cy="226" r="3"/>
+  </g>
+
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace">
+    <text x="54" y="58" fill="#5a5f6b" font-size="13" letter-spacing="3">IDENTITY_MATRIX // 0x5A42</text>
+    <circle cx="54" cy="88" r="5" fill="#00e5ff" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;.28;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="70" y="93" fill="#00e5ff" font-size="13" letter-spacing="2">SYSTEM ONLINE</text>
+
+    <text x="52" y="188" fill="url(#name)" font-family="'Space Grotesk', Inter, Arial, sans-serif" font-size="78" font-weight="600" letter-spacing="-3">ZACH BOHL</text>
+    <text x="55" y="228" fill="#8a8f9c" font-size="17" letter-spacing="2">SYSTEMS  /  QUANTUM  /  AI</text>
+    <text x="55" y="278" fill="#5a5f6b" font-size="13">&gt; writing code close to the machine</text>
+    <rect x="415" y="265" width="9" height="16" rx="1" fill="#00e5ff" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="760" y="55" fill="#5a5f6b" font-size="11" letter-spacing="2">CIRCUIT::ACTIVE</text>
+    <text x="1083" y="55" fill="#00e5ff" font-size="11" letter-spacing="2">Q[03]</text>
+    <text x="760" y="274" fill="#5a5f6b" font-size="11" letter-spacing="2">COHERENCE</text>
+    <text x="1062" y="274" fill="#7c5cff" font-size="11" letter-spacing="2">LOCKED</text>
+  </g>
+
+  <g stroke="#00e5ff" stroke-opacity=".65">
+    <path d="M18 36V18H36M1164 18h18v18M18 284v18h18M1182 284v18h-18" fill="none"/>
+  </g>
+</svg>
