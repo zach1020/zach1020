@@ -22,17 +22,47 @@ I write code close to the machine—**compilers, kernels, allocators, emulators,
 
 <br>
 
-### <code>01 // PRIMARY SIGNAL</code>
+### <code>01 // PRIMARY SIGNAL — QUANTUM COMPILERS</code>
 
 <table>
 <tr>
 <td width="62%" valign="top">
 
+#### [route-or-cut-lightsabre](https://github.com/zach1020/route-or-cut-lightsabre)
+
+A divide-and-conquer NISQ compiler unifying **heavy-hex SWAP routing** and **pre-decomposition Quasiprobability Decomposition (QPD) circuit cutting**.
+
+Prices hardware SWAP infidelity and QPD shot overhead in one additive log-space currency, uses **Stoer-Wagner min-cut + Fiedler spectral sweeps** to cut weak bridges *before* native `{cz, ecr}` lowering, and compiles islands onto strictly physically disjoint IBM heavy-hex patches.
+
+~~~text
+Pre-decomp IR ──▶ LightSABRE blame ──▶ min-cut QPD
+              ──▶ disjoint patches ──▶ recombine
+~~~
+
+</td>
+<td width="38%" valign="top">
+
+~~~text
+FAKETORINO // 133Q HERON
+────────────────────────────
+QPD shots   1,721× savings
+            (3.81× vs 6,561×)
+native CZ   188 → 157 (-16.5%)
+2Q depth    71 → 63   (-11.3%)
+fidelity    1.86× (15.9→29.5%)
+RMSE        1.37× lower (L3)
+~~~
+
+</td>
+</tr>
+<tr>
+<td width="62%" valign="top">
+
 #### [qasm-rs](https://github.com/zach1020/qasm-rs)
 
-An OpenQASM 3 compiler in Rust with **compile-time qubit linearity enforcement**.
+An OpenQASM 3 compiler in Rust with **compile-time qubit linearity enforcement** and a **HIR / circuit-DAG optimizer**.
 
-It treats qubits as linear resources—the quantum analogue of Rust ownership—so use-after-measure errors die in the compiler instead of wasting hardware time.
+Treats qubits as linear resources—the quantum analogue of Rust ownership—catching use-after-measure bugs conservatively across `if`/`else`, `for`, and `while`, then running fixed-point inverse/commuting cancellation and opt-in `{rz, sx, cx}` basis decomposition.
 
 ~~~qasm
 qubit q;
@@ -47,20 +77,20 @@ h q; // error: quantum state already collapsed
 
 ~~~text
 PIPELINE
-──────────────
+────────────────────────
 source.qasm
     ↓
-lexer
+logos lexer
     ↓
-parser + AST
+Pratt parser + AST
     ↓
-semantic analysis
+sema + qubit linearity
     ↓
 HIR / circuit DAG
     ↓
-optimization
+fixed-point DAG opt
     ↓
-OpenQASM 3
+{rz, sx, cx} / QASM 3
 ~~~
 
 </td>
@@ -73,22 +103,24 @@ OpenQASM 3
 
 | signal | transmission |
 |---|---|
-| [<code>CappyDisk</code>](https://github.com/zach1020/CappyDisk) | Native SwiftUI disk visualizer with safety-aware cleanup, a radial map, and explicit metadata-only AI inspection. |
-| [<code>zSprite</code>](https://github.com/zach1020/zSprite) | Local-first pipeline that converts short AI animation videos into game-ready transparent sprite sheets. |
-| [<code>RustybaraOS</code>](https://github.com/zach1020/RustybaraOS) | A small operating system in Rust, because the best way to understand the machine is to remove the machine's safety rails. |
-| [<code>Chip-8-Emulator</code>](https://github.com/zach1020/Chip-8-Emulator) | A C++ emulator built to make fetch → decode → execute tangible. |
-| [<code>veryrandom</code>](https://github.com/zach1020/veryrandom) | A quantum random-number generator that runs Hadamards and measurements through IBM Qiskit. |
-| [<code>ZPT2</code>](https://github.com/zach1020/ZPT2) | A GPT-2 implementation built for learning the machinery behind language models. |
+| [<code>orbtrace</code>](https://github.com/zach1020/orbtrace) | Native macOS 3D orthographic globe and WidgetKit extension for live outbound TCP telemetry (`lsof`) and streaming traceroutes, with Natural Earth coastlines and great-circle arcs. |
+| [<code>odette-stream</code>](https://github.com/zach1020/odette-stream) | Local-first Apple Silicon voice co-host for OBS and Twitch uniting bundled Kokoro TTS, `faster-whisper` STT, local Ollama inference, OBS WebSockets, and Swift global hotkeys. |
+| [<code>Orchard</code>](https://github.com/zach1020/Orchard) | Native SwiftUI chat runtime for Apple on-device Foundation Models wired to the official MCP Swift SDK with stdio/HTTP transports and per-call tool approval. |
+| [<code>StutterCappy</code>](https://github.com/zach1020/StutterCappy) | Native C++ Audio Unit v2 DSP plug-in for Logic Pro with real-time history-buffer capture, tempo-synced slicing, and accelerating ratchet curves. |
+| [<code>Habitat</code>](https://github.com/zach1020/Habitat) | Open-source, local-first UI design canvas for humans and coding agents backed by a diffable `.habitat.json` intent schema and React/Tailwind code export. |
+| [<code>sunshine-in-miniature</code>](https://github.com/zach1020/sunshine-in-miniature) | Custom screen-space GLSL post-processing shaders for Dolphin Emulator implementing tilt-shift focus bands, cascading sunlight rays, bloom, and filmic grading. |
+| [<code>Rust-Slab-Allocator</code>](https://github.com/zach1020/Rust-Slab-Allocator) | From-scratch `GlobalAlloc` slab allocator in Rust with 4 KB size-class pages, intrusive free lists, and O(1) allocation and deallocation. |
+| [<code>RustybaraOS</code>](https://github.com/zach1020/RustybaraOS) | Bare-metal hobby operating system in Rust—built to understand the machine by removing its safety rails. |
 
 <br>
 
 ### <code>03 // TOOLCHAIN</code>
 
 ~~~text
-SYSTEMS      Rust · C · C++ · x86 ASM · Linux · Swift
-QUANTUM      OpenQASM 3 · Qiskit · IBM Quantum · linear types
-COMPILERS    lexing · parsing · semantic analysis · IR · DAG optimization
-AI / ML      Python · PyTorch · MCP · model-backed developer tools
+SYSTEMS      Rust · C · C++ · Swift · x86 ASM · GLSL · Core Audio / AUv2
+QUANTUM      OpenQASM 3 · Qiskit · LightSABRE · QPD circuit cutting · IBM Heron
+COMPILERS    lexing · Pratt parsing · linear types · HIR/DAG · basis decomposition
+AI / ML      Python · PyTorch · MCP · Apple Foundation Models · local voice/LLMs
 WEB          TypeScript · React · Next.js · Node.js · APIs
 ~~~
 
